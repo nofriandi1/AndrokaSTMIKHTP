@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:text="Data Profil Pegawai" android:textColor="#7B1FA2"
+        android:textSize="16sp" android:layout_marginBottom="16dp" />
+    <TextView android:id="@+id/tvNama" style="@style/Hasil" />
+    <TextView android:id="@+id/tvAlamat" style="@style/Hasil" />
+    <TextView android:id="@+id/tvJk" style="@style/Hasil" />
+    <TextView android:id="@+id/tvAgama" style="@style/Hasil" />
+    <TextView android:id="@+id/tvUmur" style="@style/Hasil" />
+</LinearLayout>

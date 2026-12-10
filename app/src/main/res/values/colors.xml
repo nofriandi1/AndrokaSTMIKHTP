@@ -1,0 +1,7 @@
+<resources>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="icon_purple">#8E5A9B</color>
+    <color name="grad_top">#7B3FA0</color>
+    <color name="grad_bottom">#E040FB</color>
+</resources>

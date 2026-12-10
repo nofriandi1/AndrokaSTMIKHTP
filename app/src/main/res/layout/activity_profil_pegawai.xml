@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center" android:text="Profil Pegawai" android:textColor="#7B1FA2"
+            android:textSize="16sp" android:layout_marginBottom="16dp" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_person" />
+            <EditText android:id="@+id/etNama" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="Nama" android:inputType="textPersonName" android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_home" />
+            <EditText android:id="@+id/etAlamat" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="Alamat" android:inputType="textPostalAddress" android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Jenis Kelamin" android:textSize="12sp" android:layout_marginTop="8dp" />
+        <RadioGroup android:id="@+id/rgJk" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/rbPria" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pria" />
+            <RadioButton android:id="@+id/rbWanita" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Wanita" />
+        </RadioGroup>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Agama" android:textSize="12sp" android:layout_marginTop="8dp" />
+        <Spinner android:id="@+id/spAgama" android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+        <EditText android:id="@+id/etUmur" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Umur" android:inputType="number" />
+
+        <Button android:id="@+id/btnSimpan" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="Simpan" />
+    </LinearLayout>
+</ScrollView>
